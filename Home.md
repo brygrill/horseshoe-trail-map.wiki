@@ -1,0 +1,2 @@
+- Mapbox docs: https://www.mapbox.com/mapbox-gl-js/api/
+- Mapbox React examples: https://github.com/mapbox/mapbox-react-examples
